@@ -1,0 +1,26 @@
+
+📄 Insights & Summary
+---------------------
+
+1. **Profitability vs Sentiment**
+   - Fear days often show higher losses (negative closedPnL), while Greed days show more frequent gains.
+   - Distribution of PnL is skewed — extreme losses occur more in Fear.
+
+2. **Volume vs Sentiment**
+   - Trading volume (size_sum) tends to increase during Greed days, suggesting traders are more active when sentiment is optimistic.
+
+3. **Leverage vs Sentiment**
+   - Leverage usage is often higher during Greed periods, which can amplify both profits and risks.
+   - In Fear days, average leverage is lower — suggesting more cautious positioning.
+
+4. **Hidden Trends**
+   - High leverage combined with Fear sentiment is a red flag (leads to amplified losses).
+   - Accounts_active sometimes rise in Fear (panic-driven activity), but profitability worsens.
+
+✅ Overall: Market sentiment strongly influences trader behavior.
+- **Greed → higher volume + higher leverage → mixed PnL (both high gains and high losses).**
+- **Fear → cautious leverage, but panic trades often lead to losses.**
+
+This information can help design smarter trading strategies:
+- Reduce leverage during Fear periods to avoid large drawdowns.
+- Use high activity during Greed as a contrarian signal (too much optimism = potential correction).
